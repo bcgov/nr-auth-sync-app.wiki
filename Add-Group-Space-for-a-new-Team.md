@@ -40,7 +40,7 @@ To add members in Vault add the following code in integration-roles.json of [aut
 
 After this code is merged in the main branch it will run a GitHub Action in [auth-sync-app](https://github.com/bcgov-nr/auth-sync-app)
 
-Now to see the Group in the Vault application you have to create a dummy secret.
+Now to see the Group in the [Vault](https://vault-iit.apps.silver.devops.gov.bc.ca/) application you have to create a dummy secret.
 The Group space is created in the Vault app at a random path.
 When adding a dummy secret, you also have to add the path.
 ![MicrosoftTeams-image (3)](https://github.com/bcgov-nr/auth-sync-app/assets/31422051/53158c87-aaaa-4697-a2fd-b1faa7a153bd)
