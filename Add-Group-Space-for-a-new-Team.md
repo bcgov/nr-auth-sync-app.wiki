@@ -1,6 +1,6 @@
 Link to the [JIRA ticket](https://apps.nrs.gov.bc.ca/int/jira/browse/ONETEAM-2680).
 
-The first step is to create a group in [vault-sync-config](https://github.com/bcgov-nr/vault-sync-config) and give it the required permissions.
+The first step is to create a group in vault-sync-config and give it the required permissions.
 Add the following code in config.json of vault-sync-config
 
 ***
@@ -19,7 +19,7 @@ Once you push the code in the main, a GitHub action will run which will add the 
 Now we have a Group space, we need to add members to the group.
 
 There are two apps OpenSearch and Vault, for this example let's add the group members for Vault.
-To add members in Vault add the following code in integration-roles.json of [auth-sync-config-knox](https://github.com/bcgov-nr/auth-sync-config-knox)
+To add members in Vault add the following code in integration-roles.json of auth-sync-config-knox
 
 ***
 `{
